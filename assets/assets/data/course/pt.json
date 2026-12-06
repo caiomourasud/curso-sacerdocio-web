@@ -1,0 +1,1234 @@
+{
+ "schema_version": 1,
+ "id": "sacerdocio-melquisedeque",
+ "title": "Curso de Preparação para o Sacerdócio de Melquisedeque",
+ "subtitle": "Para Élderes em Perspectiva",
+ "epigraph": {
+  "text": "E, chamando os seus doze discípulos, deu-lhes poder",
+  "ref": {
+   "type": "scripture",
+   "book": "matt",
+   "chapter": 10,
+   "verses": [
+    [
+     1,
+     1
+    ]
+   ],
+   "label": "Mateus 10:1",
+   "desc": ""
+  }
+ },
+ "author": "Rodnei J. Paz",
+ "origin": "Estaca Curitiba Iguaçu · novembro de 2014",
+ "notice": "Este não é um curso oficial de A Igreja de Jesus Cristo dos Santos dos Últimos Dias.",
+ "lessons": [
+  {
+   "id": 1,
+   "title": "O que é o Sacerdócio?",
+   "intro": [
+    "O sacerdócio é o poder eterno e a autoridade de nosso Pai Celestial. Por meio do sacerdócio, Deus criou e governa os céus e a Terra. Por meio desse poder, Ele redime e exalta Seus filhos. Ele dá aos portadores dignos do sacerdócio a autoridade para administrar as ordenanças de salvação. Todos os filhos do Pai Celestial podem se qualificar para receber essas ordenanças e alcançar o poder e as bênçãos do sacerdócio."
+   ],
+   "materials": [
+    {
+     "type": "scripture",
+     "book": "dc",
+     "chapter": 36,
+     "verses": [
+      [
+       2,
+       2
+      ]
+     ],
+     "label": "D&C 36:2",
+     "desc": "O sacerdócio é a autoridade para agir em nome de Deus"
+    },
+    {
+     "type": "scripture",
+     "book": "dc",
+     "chapter": 22,
+     "verses": [],
+     "label": "D&C 22",
+     "desc": "É necessário autoridade para realizar ordenanças"
+    },
+    {
+     "type": "scripture",
+     "book": "heb",
+     "chapter": 5,
+     "verses": [
+      [
+       4,
+       4
+      ]
+     ],
+     "label": "Hebreus 5:4",
+     "desc": "Os portadores do sacerdócio são chamados por Deus"
+    },
+    {
+     "type": "scripture",
+     "book": "a-of-f",
+     "chapter": 1,
+     "verses": [
+      [
+       5,
+       5
+      ]
+     ],
+     "label": "5ª Regra de Fé",
+     "desc": "O sacerdócio é conferido pela imposição de mãos por alguém que possua autoridade"
+    },
+    {
+     "type": "talk",
+     "title": "Dispostos e Dignos para Servir",
+     "speaker": "Thomas S. Monson",
+     "source": "A Liahona, maio de 2012"
+    },
+    {
+     "type": "talk",
+     "title": "A Alegria do Sacerdócio",
+     "speaker": "Dieter F. Uchtdorf",
+     "source": "A Liahona, novembro de 2012"
+    },
+    {
+     "type": "talk",
+     "title": "Esta É Minha Obra e Minha Glória",
+     "speaker": "M. Russell Ballard",
+     "source": "A Liahona, maio de 2013"
+    },
+    {
+     "type": "text",
+     "label": "Sacerdócio",
+     "desc": "Sempre Fiéis, 2004, pp. 160–167"
+    },
+    {
+     "type": "text",
+     "label": "Sacerdócio",
+     "desc": "Guia para Estudo das Escrituras"
+    },
+    {
+     "type": "videos",
+     "titles": [
+      "As Bênçãos do Sacerdócio Estão Disponíveis para Todos",
+      "O Poder de Deus",
+      "As Bênçãos do Sacerdócio"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "text": "Por que é necessário ter autoridade para tratar das coisas de Deus?",
+     "refs": []
+    },
+    {
+     "text": "O que significa “tomar sobre si essa honra”? Como Aarão foi chamado?",
+     "refs": [
+      {
+       "type": "scripture",
+       "book": "heb",
+       "chapter": 5,
+       "verses": [
+        [
+         4,
+         4
+        ]
+       ],
+       "label": "Hebreus 5:4",
+       "desc": ""
+      },
+      {
+       "type": "scripture",
+       "book": "ex",
+       "chapter": 28,
+       "verses": [
+        [
+         1,
+         1
+        ]
+       ],
+       "label": "Êxodo 28:1",
+       "desc": ""
+      }
+     ]
+    },
+    {
+     "text": "Quais bênçãos você recebeu em sua vida devido ao sacerdócio?",
+     "refs": []
+    }
+   ],
+   "act": [
+    "Desafie os membros do quórum a compartilhar com um membro da família ou amigo o que aprenderam e sentiram a respeito do sacerdócio na aula de hoje."
+   ],
+   "guide": [
+    {
+     "num": "1.1",
+     "title": "O sacerdócio é a autoridade ou a permissão para agir em nome de Deus",
+     "paragraphs": [
+      "Escreva a palavra autoridade no quadro-negro. Mostre um cheque em branco e diga aos alunos que você gostaria de recompensar financeiramente um deles por assistir à aula. Entregue o cheque a um aluno e peça-lhe que o preencha para a pessoa sentada a seu lado. Lembre que ele deve assinar o cheque antes de dá-lo ao colega. Depois que o cheque for preenchido, mostre-o à classe e pergunte se o aluno que o recebeu terá problemas para descontá-lo.",
+      "• Legalmente, qual é a importância da assinatura num cheque?\n• Por que uma pessoa precisa da devida autoridade para realizar uma transação legal, como preencher um cheque?\n• Como isso se relaciona à necessidade de possuir a devida autoridade do sacerdócio?\n• Por que é necessário ter autoridade para tratar das coisas de Deus?",
+      "Se preferir use o exemplo de uma procuração para vender um bem, ou do guarda de trânsito ao dar uma multa. Note que em ambos os casos é necessário ter autoridade para realizar o ato.",
+      "Peça que os alunos leiam a primeira frase do verbete Sacerdócio no GEE. Pergunte: De acordo com essa definição, o que é o sacerdócio? Escreva a palavra sacerdócio ao lado de autoridade no quadro-negro. Discuta por que precisamos da autoridade do sacerdócio na Igreja do Senhor."
+     ]
+    },
+    {
+     "num": "1.2",
+     "title": "O sacerdócio é necessário para realizar as ordenanças de salvação",
+     "paragraphs": [
+      "Explique aos alunos que, nos primeiros tempos da Restauração, surgiu uma dúvida sobre a necessidade do batismo na Igreja restaurada caso uma pessoa já tivesse sido batizada em outra igreja. Peça a alguém que leia a resposta do Senhor em D&C 22.",
+      "Peça a um aluno que recite a 4ª RF e depois a outro que recite a 5ª RF.",
+      "• Que relações você vê entre essas duas regras de fé?",
+      "Ressalte que o sacerdócio é a autoridade para agir em nome (como se fosse) de Deus. Quando alguém coloca as mãos sobre outra pessoa é como se o próprio Senhor colocasse as mãos. Proferimos a bênção como se fosse o Senhor a falar (“eu te abençoo”). Ver D&C 36:2."
+     ]
+    },
+    {
+     "num": "1.3",
+     "title": "Os portadores do sacerdócio são chamados por Deus",
+     "paragraphs": [
+      "Leia Hebreus 5:4. O que significa “tomar sobre si essa honra”? Como Aarão foi chamado? Ver Êxodo 28:1. Mostrar aos membros do quórum a gravura Moisés Concede o Sacerdócio a Aarão (ver Livro de Gravuras do Evangelho, 15). Note que Deus chamou Aarão por meio do profeta Moisés, que havia sido chamado por Deus na sarça ardente. Mostrar aos alunos a gravura de um jovem a ser ordenado ao sacerdócio (ver Livro de Gravuras do Evangelho, 106). Quais semelhanças percebem nessas gravuras? Como o sacerdócio é conferido? Ver 5ª RF.",
+      "Mostre uma gravura da Primeira Visão. Peça aos alunos que expliquem o que está acontecendo nessa gravura. Explique que Deus, o Pai, e Jesus Cristo apareceram ao profeta Joseph Smith e chamaram ele para ser um profeta.",
+      "Mostre a gravura do Sacerdócio Aarônico sendo dado a Joseph Smith, e depois a gravura de Joseph recebendo o Sacerdócio de Melquisedeque.",
+      "Mostre a gravura A Restauração do Sacerdócio Aarônico (ver Livro de Gravuras do Evangelho 93) e a gravura A Restauração do Sacerdócio de Melquisedeque (ver Livro de Gravuras do Evangelho 94). Explique que alguns anos após a Primeira Visão, João Batista, o mesmo que batizou Jesus Cristo, apareceu ao profeta e restaurou o Sacerdócio Aarônico. Mais tarde, Pedro, Tiago e João também apareceram ao Profeta Joseph Smith e conferiram-lhe o Sacerdócio de Melquisedeque. Enfatize que desde então, este sacerdócio tem estado na verdadeira Igreja de Cristo."
+     ]
+    },
+    {
+     "num": "1.4",
+     "title": "Compreensão adicional sobre o Sacerdócio",
+     "paragraphs": [
+      "Dê aos alunos cópias do discurso do Presidente Thomas S. Monson “Dispostos e Dignos para Servir” (CG, Abril 2012). Peça a cada aluno que leia os primeiros sete parágrafos e encontre palavras ou frases que o Presidente Monson usa para explicar o que é o sacerdócio. Peça-lhes que escrevam as palavras ou frases no quadro (alguns dos exemplos podem ser as palavras canal, poder de Deus, e oportunidade de abençoar). O que significam essas palavras? O que mais eles aprenderam sobre o sacerdócio? Quais foram as experiências que tiveram e que fortaleceram seu testemunho do sacerdócio?",
+      "Escreva no quadro: “Quais bênçãos você recebeu em sua vida devido ao sacerdócio?” Convide os membros do quórum a refletir sobre essa pergunta e compartilhar suas respostas. Mostre um dos vídeos listados neste esboço, ou leia em conjunto os primeiros nove parágrafos do discurso do Élder M. Russell Ballard “Esta É Minha Obra e Minha Glória”. Convide os membros do quórum a procurar respostas para perguntas como: “O que é o sacerdócio?” e “Como o sacerdócio nos abençoa?” Incentive os homens a registrar histórias sobre como o sacerdócio abençoou sua família, em seus diários ou no livreto Minha Família.",
+      "Convide os alunos a encontrar nas escrituras exemplos de pessoas que foram abençoadas pelo sacerdócio (para algumas ideias, eles poderiam consultar as escrituras sugeridas neste esboço). Peça-lhes que compartilhem os exemplos que encontraram e suas próprias experiências como testemunhas do poder do sacerdócio. Em grupo, leiam os quatro primeiros parágrafos da última seção do discurso do Presidente Dieter F. Uchtdorf “A Alegria do Sacerdócio”. Como o Presidente Uchtdorf se sente sobre o sacerdócio? Convide os alunos a compartilhar seus sentimentos sobre o que significa portar o sacerdócio.",
+      "Convide os membros do quórum para encenar um debate em que um amigo de outra religião pergunta: “O que é o sacerdócio?” Como eles descreveriam o sacerdócio? Quais escrituras poderiam compartilhar? Compartilhe com os rapazes a definição de sacerdócio dada no início deste esboço ou mostre o vídeo “As Bênçãos do Sacerdócio Estão Disponíveis para Todos”, e pergunte-lhes quais são as outras verdades que aprenderam sobre o sacerdócio."
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "title": "O Sacerdócio Aarônico e o Sacerdócio de Melquisedeque",
+   "intro": [
+    "O Sacerdócio Aarônico é chamado muitas vezes de sacerdócio preparatório. Os ofícios do Sacerdócio Aarônico são os de diácono, mestre, sacerdote e bispo. Atualmente, os membros dignos da Igreja do sexo masculino podem receber o Sacerdócio Aarônico a partir da idade de 12 anos.",
+    "O Sacerdócio Aarônico “possui as chaves do ministério de anjos e do evangelho do arrependimento e do batismo” (D&C 13:1).",
+    "O Sacerdócio de Melquisedeque é o sacerdócio mais elevado ou maior e administra em assuntos espirituais (ver D&C 107:8). Esse sacerdócio maior foi dado a Adão e está na Terra sempre que o Senhor revela Seu evangelho. Inicialmente, chamava-se “Santo Sacerdócio segundo a Ordem do Filho de Deus” (D&C 107:3). Posteriormente passou a ser conhecido como Sacerdócio de Melquisedeque, nome de um grande sumo sacerdote contemporâneo do profeta Abraão.",
+    "No Sacerdócio de Melquisedeque há os ofícios de élder, sumo sacerdote, patriarca, setenta e apóstolo. O Presidente do Sacerdócio de Melquisedeque é o Presidente da Igreja."
+   ],
+   "materials": [
+    {
+     "type": "scripture",
+     "book": "dc",
+     "chapter": 13,
+     "verses": [
+      [
+       1,
+       1
+      ]
+     ],
+     "label": "D&C 13:1",
+     "desc": "O Sacerdócio Aarônico “possui as chaves do ministério de anjos e do evangelho do arrependimento e do batismo”"
+    },
+    {
+     "type": "scripture",
+     "book": "dc",
+     "chapter": 107,
+     "verses": [
+      [
+       8,
+       8
+      ]
+     ],
+     "label": "D&C 107:8",
+     "desc": "O Sacerdócio de Melquisedeque é o sacerdócio mais elevado ou maior e administra em assuntos espirituais"
+    },
+    {
+     "type": "scripture",
+     "book": "dc",
+     "chapter": 107,
+     "verses": [
+      [
+       3,
+       3
+      ]
+     ],
+     "label": "D&C 107:3",
+     "desc": "Inicialmente, chamava-se “Santo Sacerdócio segundo a Ordem do Filho de Deus”"
+    },
+    {
+     "type": "text",
+     "label": "TJS, Hebreus 7:3",
+     "desc": "O santo sacerdócio segundo a ordem do Filho de Deus é sem pai nem mãe e não tem começo nem fim de dias"
+    },
+    {
+     "type": "text",
+     "label": "Sacerdócio Aarônico",
+     "desc": "Guia para Estudo das Escrituras"
+    },
+    {
+     "type": "text",
+     "label": "Sacerdócio de Melquisedeque",
+     "desc": "Guia para Estudo das Escrituras"
+    }
+   ],
+   "questions": [
+    {
+     "text": "Quantos sacerdócios existem?",
+     "refs": [
+      {
+       "type": "scripture",
+       "book": "dc",
+       "chapter": 107,
+       "verses": [
+        [
+         1,
+         1
+        ],
+        [
+         5,
+         6
+        ]
+       ],
+       "label": "D&C 107:1, 5–6",
+       "desc": ""
+      }
+     ]
+    },
+    {
+     "text": "Por que foi revelado o Sacerdócio Aarônico?",
+     "refs": []
+    },
+    {
+     "text": "O que significa a expressão “Sem pai, sem mãe, sem genealogia”, no que diz respeito ao Sacerdócio de Melquisedeque?",
+     "refs": [
+      {
+       "type": "scripture",
+       "book": "heb",
+       "chapter": 7,
+       "verses": [
+        [
+         3,
+         3
+        ]
+       ],
+       "label": "Hebreus 7:3",
+       "desc": ""
+      }
+     ]
+    }
+   ],
+   "act": [
+    "Explique para um amigo ou membro da família os diferentes ofícios do sacerdócio, e as chaves que eles possuem."
+   ],
+   "guide": [
+    {
+     "num": "2.1",
+     "title": "O Sacerdócio é um só, mas tem diferentes partes ou graus",
+     "paragraphs": [
+      "Quantos sacerdócios existem? Um só, contudo tem diferentes partes ou graus. Ver D&C 107:1, 5–6. No quadro-negro faça um círculo grande e dentro dele um círculo menor. No círculo grande escreva Sacerdócio de Melquisedeque, e no círculo menor escreva Sacerdócio Aarônico. Note que um exemplo de um apêndice do Sacerdócio de Melquisedeque é o ofício de Diácono.",
+      "Profeta Joseph Smith: “Todo sacerdócio é segundo a ordem de Melquisedeque, contudo tem diferentes partes ou graus. (...) Todos os profetas tinham o Sacerdócio de Melquisedeque” (Ensinamentos do Profeta Joseph Smith, p. 114).",
+      "O Profeta Joseph Smith ensinou também que “embora haja dois Sacerdócios, o Sacerdócio de Melquisedeque compreende o Sacerdócio Aarônico ou Levítico e é o grande cabeça” (Ensinamentos do Profeta Joseph Smith, p. 113).",
+      "Desenhe a planta de uma casa com vários cômodos. Explique que o sacerdócio é como uma casa com vários cômodos. Só porque você não pode passar da sala de estar, não quer dizer que você não está na casa."
+     ]
+    },
+    {
+     "num": "2.2",
+     "title": "O Sacerdócio Aarônico é um sacerdócio preparatório",
+     "paragraphs": [
+      "Pedir para os alunos lerem o verbete Sacerdócio Aarônico no GEE, e marcarem as partes que mais gostaram. Deixe os alunos compartilharem o que encontraram. Faça as seguintes perguntas para orientar o debate:",
+      "• Quais são os ofícios do sacerdócio menor? Escrever no quadro: bispo, sacerdote, mestre e diácono.\n• Por que foi revelado o Sacerdócio Aarônico?\n• Qual o encargo do Sacerdócio Aarônico?\n• Que chaves possui esse sacerdócio?\n• Quando ele foi restaurado?",
+      "Explique que nos tempos do Velho Testamento somente os homens da tribo de Levi possuíam o sacerdócio menor. O Sacerdócio Aarônico (ou Levítico) assim funcionava somente entre a tribo de Levi, e o direito para tê-lo conferido sobre alguém era determinado por sua linhagem. Bastava ser levita ou filho de Aarão para receber este sacerdócio.",
+      "Joseph Smith disse que conferir o Sacerdócio Aarônico é um “trabalho preparatório” porque ele prepara o caminho para algo maior (Ensinamentos do Profeta Joseph Smith, 91)."
+     ]
+    },
+    {
+     "num": "2.3",
+     "title": "O Sacerdócio de Melquisedeque é o sacerdócio maior",
+     "paragraphs": [
+      "Pedir para os alunos fazerem o mesmo exercício, só que desta vez com o verbete Sacerdócio de Melquisedeque no GEE. Peça para lerem e marcarem as passagens mais importantes. Deixe os alunos compartilharem o que encontraram. Faça as seguintes perguntas para orientar o debate:",
+      "• Que chaves possui o Sacerdócio de Melquisedeque? Escrever no quadro: élder, sumo sacerdote, patriarca, setenta e apóstolo.\n• A quem esse poder foi revelado primeiramente?\n• Antes de se chamar Sacerdócio de Melquisedeque, como era chamado? Santo Sacerdócio segundo a Ordem do Filho de Deus.\n• Quais são os ofícios do Sacerdócio de Melquisedeque? Escrever no quadro: élder, sumo sacerdote, patriarca, setenta e apóstolo.\n• Quando esse sacerdócio foi restaurado?",
+      "Hebreus 7:3. O que significa a expressão, “Sem pai, sem mãe, sem genealogia”, no que diz respeito ao Sacerdócio de Melquisedeque?",
+      "Bruce R. McConkie: “Comparando-se o Sacerdócio Aarônico, conforme era administrado na antiga Israel, a ordem do Sacerdócio de Melquisedeque não veio a existir através de descendência de pai e de mãe. (...) Isto é, o direito de possuir este sumo sacerdócio não era herdado, como acontecia aos levitas e filhos de Aarão. A retidão era um requisito absoluto para se conferir o Sacerdócio maior” (Vida e Ensinamentos de Jesus e seus apóstolos, p. 423).",
+      "Enfatize que uma das principais diferenças entre o Sacerdócio Aarônico e de Melquisedeque é a forma como ele é recebido. Na antiga Israel o Sacerdócio Aarônico era hereditário. Bastava ser levita ou filho de Aarão para receber este sacerdócio. Já o sacerdócio de Melquisedeque não era hereditário. Já na antiga Israel a retidão era um requisito absoluto para se receber este sacerdócio. Por isso, este sacerdócio somente é recebido por meio de convênio e juramento.",
+      "Mostre uma gravura do Templo de Salt Lake. Explique que as torres da frente representam o Sacerdócio de Melquisedeque, enquanto as torres de trás representam o Sacerdócio Aarônico. Use os buracos e janelas da torre para contar os ofícios do sacerdócio."
+     ]
+    },
+    {
+     "num": "2.4",
+     "title": "Melquisedeque foi um grande sumo sacerdote",
+     "paragraphs": [
+      "Leia em voz alta o verbete Melquisedeque no GEE. Aliste no quadro tudo o que aprender sobre Melquisedeque.",
+      "Leia uma ou mais referências abaixo para uma compreensão adicional sobre Melquisedeque: Gên. 14:18–20; Hebreus 5:6; TJS — Gênesis 14:25–40."
+     ]
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "title": "O que são as chaves do sacerdócio?",
+   "intro": [
+    "As chaves do sacerdócio são a autoridade que o Pai Celestial deu aos líderes do sacerdócio para conduzir o uso de Seu sacerdócio na Terra. Jesus Cristo possui todas as chaves do sacerdócio. “As chaves desta dispensação”, que são necessárias para dirigir a Igreja, foram conferidas ao Profeta Joseph Smith (ver D&C 110:16). Hoje os membros da Primeira Presidência e do Quórum dos Doze Apóstolos possuem todas essas chaves. As chaves do sacerdócio também são dadas à Presidência dos Setenta; presidentes de templos, missões, estacas e distritos; bispos; presidentes de ramo e presidentes de quórum — incluindo presidentes dos quóruns do Sacerdócio Aarônico."
+   ],
+   "materials": [
+    {
+     "type": "scripture",
+     "book": "matt",
+     "chapter": 16,
+     "verses": [
+      [
+       18,
+       19
+      ]
+     ],
+     "label": "Mateus 16:18–19",
+     "desc": "A Pedro são prometidas as chaves do reino de Deus"
+    },
+    {
+     "type": "scripture",
+     "book": "mosiah",
+     "chapter": 25,
+     "verses": [
+      [
+       19,
+       19
+      ]
+     ],
+     "label": "Mosias 25:19",
+     "desc": "Mosias autoriza Alma a organizar a Igreja por meio das chaves do sacerdócio"
+    },
+    {
+     "type": "scripture",
+     "book": "dc",
+     "chapter": 65,
+     "verses": [
+      [
+       2,
+       2
+      ]
+     ],
+     "label": "D&C 65:2",
+     "desc": "As chaves do sacerdócio são necessárias para que o evangelho siga adiante"
+    },
+    {
+     "type": "scripture",
+     "book": "dc",
+     "chapter": 124,
+     "verses": [
+      [
+       123,
+       123
+      ],
+      [
+       142,
+       143
+      ]
+     ],
+     "label": "D&C 124:123, 142–143",
+     "desc": "Os presidentes possuem as chaves do sacerdócio para dirigir o trabalho do ministério"
+    },
+    {
+     "type": "scripture",
+     "book": "dc",
+     "chapter": 132,
+     "verses": [
+      [
+       7,
+       7
+      ]
+     ],
+     "label": "D&C 132:7",
+     "desc": "O Presidente da Igreja é a única pessoa na Terra autorizada a exercer todas as chaves do sacerdócio"
+    },
+    {
+     "type": "scripture",
+     "book": "dc",
+     "chapter": 2,
+     "verses": [],
+     "label": "D&C 2",
+     "desc": "Elias revelará o Sacerdócio; plantam-se as promessas dos pais no coração dos filhos"
+    },
+    {
+     "type": "scripture",
+     "book": "dc",
+     "chapter": 13,
+     "verses": [],
+     "label": "D&C 13",
+     "desc": "João Batista restaurou o Sacerdócio Aarônico"
+    },
+    {
+     "type": "scripture",
+     "book": "js-h",
+     "chapter": 1,
+     "verses": [
+      [
+       66,
+       72
+      ]
+     ],
+     "label": "Joseph Smith—História 1:66–72",
+     "desc": "João Batista restaurou o Sacerdócio Aarônico"
+    },
+    {
+     "type": "scripture",
+     "book": "dc",
+     "chapter": 27,
+     "verses": [
+      [
+       12,
+       13
+      ]
+     ],
+     "label": "D&C 27:12–13",
+     "desc": "Pedro, Tiago e João restauraram o Sacerdócio de Melquisedeque"
+    },
+    {
+     "type": "scripture",
+     "book": "dc",
+     "chapter": 110,
+     "verses": [
+      [
+       13,
+       16
+      ]
+     ],
+     "label": "D&C 110:13–16",
+     "desc": "Elias, o profeta, volta e entrega as chaves de sua dispensação, conforme prometido por Malaquias"
+    },
+    {
+     "type": "talk",
+     "title": "As Chaves e a Autoridade do Sacerdócio",
+     "speaker": "Dallin H. Oaks",
+     "source": "A Liahona, maio de 2014, p. 49"
+    },
+    {
+     "type": "text",
+     "label": "As Chaves do Sacerdócio",
+     "desc": "Sempre Fiéis, 2004, pp. 163–164"
+    },
+    {
+     "type": "text",
+     "label": "Chaves do Sacerdócio",
+     "desc": "Guia para Estudo das Escrituras"
+    },
+    {
+     "type": "videos",
+     "titles": [
+      "Aprenda Seu Dever",
+      "A Restauração das Chaves do Sacerdócio",
+      "O Sacerdócio, uma Oportunidade de Servir",
+      "Restauração do Sacerdócio"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "text": "Se você estivesse de férias, longe de uma Igreja, poderia administrar o sacramento a sua família?",
+     "refs": []
+    },
+    {
+     "text": "O que são as chaves do sacerdócio? Quem possui as chaves do sacerdócio na Igreja?",
+     "refs": [
+      {
+       "type": "scripture",
+       "book": "matt",
+       "chapter": 16,
+       "verses": [
+        [
+         18,
+         19
+        ]
+       ],
+       "label": "Mateus 16:18–19",
+       "desc": ""
+      },
+      {
+       "type": "scripture",
+       "book": "dc",
+       "chapter": 124,
+       "verses": [
+        [
+         123,
+         123
+        ],
+        [
+         142,
+         143
+        ]
+       ],
+       "label": "D&C 124:123, 142–143",
+       "desc": ""
+      },
+      {
+       "type": "scripture",
+       "book": "dc",
+       "chapter": 132,
+       "verses": [
+        [
+         7,
+         7
+        ]
+       ],
+       "label": "D&C 132:7",
+       "desc": ""
+      }
+     ]
+    }
+   ],
+   "act": [
+    "Compartilhar seus sentimentos sobre a responsabilidade de possuir as chaves do sacerdócio.",
+    "Convidar membros do quórum para compartilhar com seus familiares o que aprenderam hoje."
+   ],
+   "guide": [
+    {
+     "num": "3.1",
+     "title": "As chaves do sacerdócio servem para organizar e dirigir o uso do sacerdócio",
+     "paragraphs": [
+      "Convide os membros do quórum a debater sobre a seguinte situação: “Se você estivesse de férias, longe de uma Igreja, poderia administrar o sacramento a sua família?” Inclua no debate as seguintes perguntas: O que são as chaves do sacerdócio? Quem possui as chaves do sacerdócio na Igreja? Incentive-os a procurar respostas à medida que leem “As Chaves do Sacerdócio”, nas páginas 163–164 do livreto Sempre Fiéis, ou assistam ao vídeo “A Restauração das Chaves do Sacerdócio”.",
+      "Peça a um membro do quórum que mostre a sua carteira de motorista. Pergunte: Para que serve uma carteira de motorista? Depois de ouvir os alunos, explique que a carteira de motorista dá o direito de dirigir um veículo em todo o território nacional. Então pergunte: Além da carteira de motorista, o que mais é necessário para se dirigir um carro? Depois de ouvir os alunos, certifique-se que eles compreendam que além da carteira ou habilitação, é necessário ter as chaves do carro (mostre as chaves do seu carro). Explique que mesmo que um filho tenha carteira de motorista, ele não pode dirigir o carro do pai a menos que o pai lhe dê as chaves. Enfatize que o irmão do quórum que mostrou sua carteira de motorista, não pode dirigir o carro de uma outra pessoa a menos que essa pessoa lhe dê as chaves para dirigi-lo.",
+      "Escreva as seguintes referências de escritura no quadro: Mateus 16:18–19; D&C 124:123, 142–143; D&C 132:7. Convide os membros do quórum a ler cada uma das escrituras e resumir em uma frase o que aprenderam nos versículos sobre as chaves do sacerdócio. Pergunte aos membros do quórum por que é importante que as chaves do sacerdócio estejam na Terra hoje."
+     ]
+    },
+    {
+     "num": "3.2",
+     "title": "As chaves do Sacerdócio foram restauradas ao Profeta Joseph Smith",
+     "paragraphs": [
+      "Mostre gravuras que retratem eventos da restauração do sacerdócio (ver Livro de Gravuras do Evangelho 93 [A Restauração do Sacerdócio Aarônico], 94 [A Restauração do Sacerdócio de Melquisedeque], e 95 [Elias no Templo de Kirtland]). Peça para explicarem o que sabem sobre cada uma dessas gravuras. Ao mostrar a gravura da Restauração do Sacerdócio Aarônico, peça a um aluno que leia o cabeçalho de Doutrina e Convênios 13 e faça um resumo do que aprendeu.",
+      "Mostre o vídeo “A Restauração do Sacerdócio”. Peça para os membros do quórum que identifiquem os participantes-chave nesses eventos (como Joseph Smith, João Batista e Elias). Peça para os irmãos discutirem como a restauração do sacerdócio pode abençoar a vida deles agora e no futuro.",
+      "Explique que o sacerdócio foi restaurado a Joseph Smith pela imposição de mãos daqueles que o possuíam na antiguidade. Em maio de 1829, João Batista restaurou o Sacerdócio Aarônico e, pouco depois, Pedro, Tiago e João, três dos primeiros apóstolos do Salvador, restauraram o Sacerdócio de Melquisedeque. No dia 3 de abril de 1836, Moisés, Elias, o Profeta, e Elias restauraram outras chaves do sacerdócio."
+     ]
+    },
+    {
+     "num": "3.3",
+     "title": "Quem possui as chaves do sacerdócio?",
+     "paragraphs": [
+      "Mostre um molho de chaves. Pergunte: quem possui as chaves do sacerdócio na Igreja? Mostre a gravura de Jesus Cristo ordenando os seus Apóstolos. Explique que Jesus Cristo possui todas as chaves do sacerdócio de Sua Igreja. Ele conferiu a cada um de Seus apóstolos todas as chaves pertencentes ao reino de Deus na Terra. O mais antigo dentre os Apóstolos vivos, o Presidente da Igreja, é a única pessoa na Terra autorizada a exercer todas as chaves do sacerdócio.",
+      "Explique que o Presidente da Igreja delega chaves do sacerdócio a outros líderes do sacerdócio para que eles presidam em suas áreas de responsabilidade. As chaves do sacerdócio são conferidas aos presidentes de templo, de missão, de estaca e de distrito, aos bispos e presidentes de ramo e aos presidentes de quórum. Essa autoridade presidente somente é válida para as responsabilidades específicas do chamado de cada líder e dentro da área geográfica sob sua jurisdição. Quando os líderes do sacerdócio são desobrigados de seu chamado, eles deixam de ser portadores das chaves correspondentes àquele chamado."
+     ]
+    },
+    {
+     "num": "3.4",
+     "title": "Compreensão adicional sobre as Chaves do Sacerdócio de Melquisedeque",
+     "paragraphs": [
+      "Convide cada membro do quórum para ler a seção III do discurso do Élder Dallin H. Oaks “As Chaves e a Autoridade do Sacerdócio” e escrever um breve parágrafo resumindo, em suas próprias palavras, o que aprendeu sobre as chaves do sacerdócio. Dê tempo aos rapazes para compartilhar o que escreveram e para fazer qualquer pergunta que eles tenham sobre as chaves do sacerdócio. Convide os rapazes a dizer o que aprenderam hoje. Eles compreendem melhor as chaves do sacerdócio? Quais são os sentimentos ou as impressões que eles têm? Eles têm mais alguma pergunta? Valeria a pena despender mais tempo nesse assunto?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Como a dignidade afeta o poder do sacerdócio?",
+   "intro": [
+    "A autoridade do sacerdócio vem por meio de ordenação, mas para exercer o poder do sacerdócio é necessário retidão, fidelidade, obediência e diligência. Mesmo que recebamos a autoridade do sacerdócio pela imposição de mãos, não teremos nenhum poder do sacerdócio se formos desobedientes, indignos ou não tivermos disposição para servir."
+   ],
+   "materials": [
+    {
+     "type": "scripture",
+     "book": "dc",
+     "chapter": 38,
+     "verses": [
+      [
+       42,
+       42
+      ]
+     ],
+     "label": "D&C 38:42",
+     "desc": "É ordenado que os portadores do sacerdócio sejam limpos"
+    },
+    {
+     "type": "scripture",
+     "book": "dc",
+     "chapter": 121,
+     "verses": [
+      [
+       34,
+       46
+      ]
+     ],
+     "label": "D&C 121:34–46",
+     "desc": "O poder do sacerdócio não pode ser exercido sem retidão"
+    },
+    {
+     "type": "talk",
+     "title": "Poder no Sacerdócio",
+     "speaker": "Neil L. Andersen",
+     "source": "A Liahona, novembro de 2013"
+    },
+    {
+     "type": "talk",
+     "title": "Os Poderes do Céu",
+     "speaker": "David A. Bednar",
+     "source": "A Liahona, maio de 2012"
+    },
+    {
+     "type": "videos",
+     "titles": [
+      "Santificai-vos",
+      "Poder e Autoridade do Sacerdócio"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "text": "Como a dignidade afeta o poder do sacerdócio?",
+     "refs": [
+      {
+       "type": "scripture",
+       "book": "dc",
+       "chapter": 121,
+       "verses": [
+        [
+         36,
+         37
+        ]
+       ],
+       "label": "D&C 121:36–37",
+       "desc": ""
+      }
+     ]
+    },
+    {
+     "text": "Quais são algumas coisas que podem limitar nosso poder no sacerdócio? O que podemos fazer para ter acesso a um maior poder no sacerdócio?",
+     "refs": []
+    },
+    {
+     "text": "Como o pecado afeta o poder do sacerdócio?",
+     "refs": [
+      {
+       "type": "scripture",
+       "book": "dc",
+       "chapter": 38,
+       "verses": [
+        [
+         42,
+         42
+        ]
+       ],
+       "label": "D&C 38:42",
+       "desc": ""
+      },
+      {
+       "type": "scripture",
+       "book": "dc",
+       "chapter": 121,
+       "verses": [
+        [
+         34,
+         46
+        ]
+       ],
+       "label": "D&C 121:34–46",
+       "desc": ""
+      }
+     ]
+    }
+   ],
+   "act": [
+    "Convide os membros do quórum a fazer planos para viver sendo mais dignos do sacerdócio."
+   ],
+   "guide": [
+    {
+     "num": "4.1",
+     "title": "A dignidade é um pré-requisito para a obtenção do poder do sacerdócio",
+     "paragraphs": [
+      "Peça a um membro do quórum que desligue as luzes da sala de aula. Qual a utilidade de uma lâmpada sem energia elétrica? Como isso se relaciona a um portador do sacerdócio? Leiam juntos Doutrina e Convênios 121:36–37, e escreva no quadro: “Como a dignidade afeta o poder do sacerdócio?” Convide os membros do quórum a compartilhar suas respostas à pergunta. Convide-os a pensar sobre essa pergunta ao lerem os sete parágrafos do discurso do Élder Neil L. Andersen “Poder no Sacerdócio” começando com a frase “Sabemos que o poder do santo sacerdócio”. Quais outros pensamentos os alunos têm a respeito do efeito da retidão pessoal no poder do sacerdócio? Quais são algumas coisas que podem limitar nosso poder no sacerdócio? O que podemos fazer para ter acesso a um maior poder no sacerdócio?",
+      "Debata algumas das seguintes citações:",
+      "Presidente Boyd K. Packer: “Temos feito um bom trabalho na distribuição da autoridade do sacerdócio. Temos a autoridade do sacerdócio plantada em quase toda parte. Temos quóruns de élderes e de sumos sacerdotes no mundo inteiro. Mas a distribuição da autoridade do sacerdócio, em minha opinião, passou à frente da distribuição do poder do sacerdócio. O sacerdócio não tem a força que deveria ter e não terá essa força até que o poder do sacerdócio esteja firmemente estabelecido nas famílias, como deveria” (CG, abril de 2010).",
+      "Élder David A. Bednar: “O recebimento da autoridade do sacerdócio pela imposição de mãos é um começo importante, mas não é o suficiente. A ordenação confere autoridade, mas exige-se retidão para agirmos com poder (...)” (CG, abril 2012).",
+      "Certifique-se de que os alunos compreendam a diferença entre a autoridade do sacerdócio e o poder do sacerdócio. Enfatize que a dignidade é um pré-requisito para a obtenção do poder do sacerdócio."
+     ]
+    },
+    {
+     "num": "4.2",
+     "title": "O pecado afeta o poder do sacerdócio",
+     "paragraphs": [
+      "Convide os rapazes a ler Doutrina e Convênios 38:42; 121:34–46 e responder às seguintes perguntas: Como o pecado afeta o poder do sacerdócio? Quais são algumas tentações que vocês enfrentam que podem levá-los a perder o poder no sacerdócio? Quais são os princípios que regem o uso do sacerdócio? Convide os alunos a falar sobre portadores do sacerdócio que conhecem que exemplificam os princípios que regem o poder do sacerdócio.",
+      "Peça a um membro do quórum para contar a história de José que resistiu à esposa de Potifar (ver Gênesis 39, 41) e outro para contar a história de Davi que cedeu à tentação (ver II Samuel 11–12). Em quórum, discutam o que essas histórias ensinam sobre a relação existente entre o poder do sacerdócio e a dignidade pessoal. Como José foi abençoado por sua fidelidade? O que Davi poderia ter feito para evitar a tragédia?"
+     ]
+    },
+    {
+     "num": "4.3",
+     "title": "Os portadores do sacerdócio devem ter as mãos limpas e o coração puro",
+     "paragraphs": [
+      "Peça aos membros do quórum para ler Mosias 4:30 e Doutrina e Convênios 63:16 e identificar as consequências de ter pensamentos impuros. Peça-lhes que comparem esses avisos com as bênçãos de deixar que “a virtude adorne [nossos] pensamentos incessantemente” (D&C 121:45). Debatam o que podem fazer para ter sempre pensamentos puros e limpos. Depois, peça que os alunos leiam somente o tópico “As Bênçãos de Sermos Castos”, no discurso Cremos em Ser Castos do Élder David A. Bednar (CG, Abril 2013). Peça que identifiquem as bênçãos de sermos castos.",
+      "Debata uma ou mais das citações abaixo:",
+      "Presidente Thomas S. Monson: “Estamos com as mãos limpas? Temos o coração puro? Revendo as páginas da história, encontramos uma lição sobre dignidade nas palavras do rei Dario em seu leito de morte. De acordo com os devidos ritos, Dario tinha sido reconhecido como o legítimo rei do Egito. Seu rival, Alexandre, o Grande, tinha sido declarado filho legítimo de Amon. Ele também era faraó. Quando Alexandre encontrou Dario às portas da morte, colocou as mãos sobre a cabeça dele para curá-lo, ordenando que se erguesse e assumisse o seu poder real, dizendo: ‘Juro-te, Dario, por todos os deuses, que faço estas coisas com sinceridade e sem falsidade’. Dario respondeu com uma gentil repreensão: ‘Alexandre, meu rapaz, (...) achas que podes tocar o céu com essas tuas mãos?’” (Adaptado de Hugh Nibley, Abraham in Egypt [1981], p. 192.) (CG, Out 2006).",
+      "Presidente Boyd K. Packer: “Há vários anos, uma família se reuniu à beira do leito de uma dinamarquesa idosa. Entre eles estava seu filho rebelde de meia idade. Ele morava naquela casa havia vários anos. Em meio às lágrimas, ele suplicou: ‘Mamãe, você tem que viver, você não pode morrer. Você não pode ir. Não vou deixar’. A frágil mãe ergueu os olhos para o filho e, com seu forte sotaque dinamarquês, disse: ‘Mas onde está seu poder?’” (CG, Abril 2010)."
+     ]
+    },
+    {
+     "num": "4.4",
+     "title": "A dignidade ativa o poder do sacerdócio",
+     "paragraphs": [
+      "Convide os membros do quórum a procurar no discurso do Élder David A. Bednar “Os Poderes do Céu” ou ao assistirem ao vídeo “O Poder do Sacerdócio e a Autoridade do Sacerdócio”, declarações que os ensinem a respeito de dignidade e do poder do sacerdócio. Depois, convide-os a compartilhar com o quórum o que encontraram."
+     ]
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Convênio e Juramento do Sacerdócio",
+   "intro": [
+    "O Sacerdócio de Melquisedeque é recebido por juramento tácito, bem como por convênio. Deus jura ou afirma solenemente que será fiel às suas promessas. O homem faz o convênio ou a promessa solene de que irá magnificar o seu chamado no sacerdócio. Quando os portadores do sacerdócio são fiéis e magnificam os seus chamados conforme as instruções de Deus, Ele os abençoa. Os que forem fiéis até o fim e fizerem tudo o que ele requer, receberão tudo o que o Pai possui, incluindo a vida eterna (D&C 84:33–44; D&C 14:7). Note que os portadores do sacerdócio devem magnificar o seu chamado e não o sacerdócio, porque este já é magnífico."
+   ],
+   "materials": [
+    {
+     "type": "scripture",
+     "book": "dc",
+     "chapter": 84,
+     "verses": [
+      [
+       33,
+       44
+      ]
+     ],
+     "label": "D&C 84:33–44",
+     "desc": "Convênio e Juramento do Sacerdócio"
+    },
+    {
+     "type": "scripture",
+     "book": "dc",
+     "chapter": 14,
+     "verses": [
+      [
+       7,
+       7
+      ]
+     ],
+     "label": "D&C 14:7",
+     "desc": "A vida eterna é o maior dom de Deus"
+    },
+    {
+     "type": "scripture",
+     "book": "dc",
+     "chapter": 107,
+     "verses": [
+      [
+       99,
+       100
+      ]
+     ],
+     "label": "D&C 107:99–100",
+     "desc": "Todo homem deve aprender o seu dever"
+    },
+    {
+     "type": "scripture",
+     "book": "jacob",
+     "chapter": 1,
+     "verses": [
+      [
+       19,
+       19
+      ]
+     ],
+     "label": "Jacó 1:19",
+     "desc": "Devemos magnificar o nosso chamado"
+    },
+    {
+     "type": "scripture",
+     "book": "heb",
+     "chapter": 7,
+     "verses": [
+      [
+       18,
+       22
+      ]
+     ],
+     "label": "Hebreus 7:18–22",
+     "desc": "E visto como não é sem prestar juramento... foram feitos sacerdotes"
+    },
+    {
+     "type": "text",
+     "label": "Convênio e Juramento do Sacerdócio",
+     "desc": "Guia para Estudo das Escrituras"
+    },
+    {
+     "type": "talk",
+     "title": "Acautelai-vos",
+     "speaker": "Anthony D. Perkins",
+     "source": "CG, Out 2012"
+    },
+    {
+     "type": "talk",
+     "title": "A Fé e o Juramento e Convênio do Sacerdócio",
+     "speaker": "Henry B. Eyring",
+     "source": "CG, Abril 2008"
+    }
+   ],
+   "questions": [
+    {
+     "text": "Imagina que você é um portador do Sacerdócio de Melquisedeque e recebeu o chamado para ser o recepcionista da Ala. Como você poderia magnificar o seu chamado?",
+     "refs": [
+      {
+       "type": "scripture",
+       "book": "dc",
+       "chapter": 84,
+       "verses": [
+        [
+         33,
+         33
+        ]
+       ],
+       "label": "D&C 84:33",
+       "desc": ""
+      }
+     ]
+    },
+    {
+     "text": "O que o Senhor quis dizer com “vos acauteleis de vós mesmos”? Quais são algumas coisas que os homens precisam se acautelar de si mesmos?",
+     "refs": [
+      {
+       "type": "scripture",
+       "book": "dc",
+       "chapter": 84,
+       "verses": [
+        [
+         41,
+         43
+        ]
+       ],
+       "label": "D&C 84:41–43",
+       "desc": ""
+      },
+      {
+       "type": "scripture",
+       "book": "mosiah",
+       "chapter": 3,
+       "verses": [
+        [
+         18,
+         18
+        ]
+       ],
+       "label": "Mosias 3:18",
+       "desc": ""
+      }
+     ]
+    },
+    {
+     "text": "Por que devemos ficar confiantes, em vez de temerosos?",
+     "refs": []
+    }
+   ],
+   "act": [
+    "Converse com um portador do Sacerdócio de Melquisedeque que serve com dedicação para saber dele, de que modo o Convênio e Juramento do Sacerdócio influencia suas ações."
+   ],
+   "guide": [
+    {
+     "num": "5.1",
+     "title": "Visão Geral do Convênio e Juramento do Sacerdócio de Melquisedeque",
+     "paragraphs": [
+      "Imaginem que estão prestes a comprar um carro ou a casa dos seus sonhos. O que devem fazer antes de assinar o contrato de compra e venda? Depois de ouvir os alunos, ressalte a necessidade de ler o contrato com atenção a fim de conhecer todas as suas cláusulas e condições. Explique que ao aceitarem e se qualificarem para receber o Sacerdócio de Melquisedeque, é como se estivessem assinando um contrato com Deus. Esse contrato tácito (não expresso ou implícito), é chamado de “Convênio e Juramento do Sacerdócio de Melquisedeque”. Por isso, convide os membros do quórum a prestarem atenção a todas as cláusulas e condições desse Convênio e Juramento, bem como fazer perguntas se surgirem dúvidas.",
+      "Explique que o convênio e juramento do Sacerdócio está registrado em D&C 84:33–44, e pode ser dividido em três partes: (escreva no quadro)",
+      "1) O convênio que os homens fazem (O Encargo).\n2) O juramento de Deus (bênçãos prometidas).\n3) Advertência.",
+      "Diga aos alunos que irão estudar com detalhes cada uma dessas três partes do Convênio e Juramento do Sacerdócio de Melquisedeque."
+     ]
+    },
+    {
+     "num": "5.1",
+     "title": "O convênio que os homens fazem (O Encargo)",
+     "paragraphs": [
+      "D&C 84:33. Quais são as duas coisas que os homens prometem ao receber o Sacerdócio de Melquisedeque? Ser fiel e digno, bem como magnificar seu chamado.",
+      "Uso de objeto: Mostre uma lupa para a classe.",
+      "Pergunte: Alguém sabe o que significa a palavra “magnificar”? Em inglês a palavra é magnify, que significa “tornar alguma coisa maior”, ou “fazer alguma coisa parecer maior ou mais importante do que é” (Merriam-Webster Dictionary). Explique que em inglês “lupa”, ou “lente de aumento” se chama “magnify glass”. Esse é o significado da palavra magnificar, tornar o seu chamado maior do que ele é.",
+      "Portanto, o sacerdócio implica o dever de servir na Igreja e servir de forma magnífica. Um portador do Sacerdócio de Melquisedeque, por exemplo, não pode se dar ao luxo de recusar um chamado, ou de ser relapso no cumprimento do seu dever, porque ele fez um convênio de magnificar o seu chamado.",
+      "Por fim, ressalte que não magnificamos o sacerdócio, porque este já é magnífico por natureza. O que devemos magnificar é o nosso chamado no sacerdócio.",
+      "Estudo de caso: Imagina que você é um portador do Sacerdócio de Melquisedeque e recebeu o chamado para ser o recepcionista da Ala. Como você poderia magnificar o seu chamado? Note que Deus não exige que tenhamos chamados de destaque na Igreja, mas espera que nos destaquemos em nossos chamados.",
+      "Escolha uma das citações abaixo para compartilhar com os alunos:",
+      "Presidente John Taylor: “Caso não cumpram o seu chamado honrosamente, Deus os considera responsáveis pelas pessoas a quem poderiam ter salvado se houvessem feito a sua obrigação” (Ensinamentos dos Presidentes da Igreja: John Taylor, 2001, p. 164).",
+      "Presidente Gordon B. Hinckley: “Esta Igreja não pertence a seu presidente. Seu líder é o Senhor Jesus Cristo, cujo nome cada um de nós tomou sobre si. Estamos todos juntos neste grande empreendimento. Estamos aqui para ajudar nosso Pai em Sua obra e Sua glória, ‘levar a efeito a imortalidade e vida eterna do homem’ (Moisés 1:39). A obrigação de cada um é tão séria em sua esfera de responsabilidade quanto o é a minha em minha esfera. Não há chamado nesta Igreja que seja pequeno ou de pouca consequência. Todos nós, ao cumprirmos nossas responsabilidades, tocamos a vida de outrem. A cada um de nós, em nossas respectivas responsabilidades, o Senhor disse: ‘Portanto sê fiel; ocupa o cargo para o qual te designei; socorre os fracos, ergue as mãos que pendem e fortalece os joelhos enfraquecidos’ (D&C 81:5)” (A Liahona, julho de 1995, p. 76.) (Cf. MP Seminário, p. 184).",
+      "Élder Dallin H. Oaks: “Nesta conferência, vimos a desobrigação de alguns irmãos fiéis e apoiamos o chamado de outros. Nessa rotatividade — tão conhecida na Igreja — não ‘descemos’ quando somos desobrigados nem ‘subimos’ quando somos chamados. Não há ‘em cima ou embaixo’ no serviço do Senhor. Há apenas ‘para frente ou para trás’, e essa diferença depende de como aceitamos nossa desobrigação e nosso chamado e de como agimos em relação a eles” (CG, Abril 2014).",
+      "O Élder Dallin H. Oaks descreveu a experiência do Presidente J. Reuben Clark da seguinte forma: “Depois de servir por dezesseis anos como extraordinariamente influente primeiro conselheiro, a Primeira Presidência foi reorganizada, e ele foi chamado como segundo conselheiro. Deixando um exemplo de humildade e disposição de servir que influenciou gerações, ele disse: ‘No serviço do Senhor, não importa onde você serve, mas, sim, como o faz. Na Igreja de Jesus Cristo dos Santos dos Últimos Dias, assumimos o cargo para o qual fomos devidamente chamados, e ninguém busca nem recusa esse chamado’” (Presidente J. Reuben Clark, Conference Report, abril de 1951, p. 154.) (Citado pelo Élder Dallin H. Oaks, Conf. Geral out. 2002).",
+      "D&C 84:44. Que outro convênio os homens fazem ao receber o Sacerdócio de Melquisedeque? Aonde encontramos a palavra de Deus? Nas escrituras, nas palavras dos profetas vivos, e na revelação pessoal. Enfatize que para podermos viver de acordo com a palavra de Deus, precisamos conhecer e estudar a palavra de Deus. Convide os alunos a se comprometerem a estudar regularmente as santas escrituras e as palavras dos profetas vivos."
+     ]
+    },
+    {
+     "num": "5.2",
+     "title": "O juramento de Deus (bênçãos prometidas)",
+     "paragraphs": [
+      "Peça aos alunos que façam uma leitura silenciosa de D&C 84:33–40 procurando pelas bênçãos que Deus promete àqueles que recebem este Sacerdócio. Depois de dar tempo suficiente para os alunos procurarem as respostas, peça que compartilhem o que encontraram. Anote as respostas no quadro, debaixo do título: o juramento de Deus.",
+      "Depois dos alunos compartilharem suas respostas, certifique-se de abordar as seguintes promessas:",
+      "D&C 84:33. Serão santificados pelo Espírito. Ressalte que a santificação é o “processo pelo qual a pessoa se livra do pecado e torna-se pura, limpa e santa, por meio da expiação de Jesus Cristo” (“Santificação”, GEE). Em outras palavras, serão perdoados de seus pecados e perderão o desejo de pecar.",
+      "D&C 84:33. Renovação do corpo. Mostre uma foto ou gravura recente da Primeira Presidência, ou membro do Quórum dos Doze Apóstolos. Peça para os alunos tentarem adivinhar quantos anos esses homens têm. Diga a idade dos Apóstolos na foto. Explique que esses homens viajam pelo mundo inteiro, e servem em seus chamados até morrer.",
+      "D&C 84:34. Tornam-se os filhos de Moisés e de Aarão e a semente de Abraão. Por que é importante nos tornarmos filhos desses profetas? Porque para eles foram feitas grandes promessas. Ser considerados filhos deles, nos torna herdeiros de suas promessas. Nos torna os eleitos de Deus.",
+      "D&C 84:38. Tudo o que meu Pai possui ser-lhe-á dado. Pergunte: O que é tudo o que o Pai possui? A resposta pode incluir: conhecimento, poder, glória, reinos, mundos sem fim, família. Cruzar com D&C 14:7. Note que o maior dom que Deus pode nos dar é a vida eterna (a vida em família)."
+     ]
+    },
+    {
+     "num": "5.3",
+     "title": "Advertência",
+     "paragraphs": [
+      "D&C 84:41–43. Quais são as 3 advertências o Senhor faz aos homens que recebem o Sacerdócio de Melquisedeque? 1) Quebrar este convênio; 2) Recusar este sacerdócio; 3) Se acautelar (explique que na versão em inglês temos “beware concerning yourselves”, ou seja, “vos acauteleis de vós mesmos”). O que o Senhor quis dizer com “vos acauteleis de vós mesmos”? Ver Mosias 3:18. Quais são algumas coisas que os homens precisam se acautelar de si mesmos?",
+      "No discurso “Acautelai-vos” (CG, Out 2012) peça a um membro do quórum que leia os três parágrafos do título “Juramento e Convênio do Sacerdócio”. Debata com os alunos a seguinte pergunta: “Por que Deus nos ordenaria a acautelar-nos?” Depois de ouvir as respostas dos alunos, peça que leiam em silêncio o tópico “Evitar Tragédias” no mesmo discurso. Peça que procurem no discurso o que podemos fazer para evitar uma tragédia pessoal. Depois de ouvir os alunos, enfatize a importância de aprofundar a conversão pessoal e fortalecer a família.",
+      "A fim de evitar que os membros do quórum tenham medo de aceitar o convênio e juramento do sacerdócio, leia no discurso do Presidente Henry B. Eyring A Fé e o Juramento e Convênio do Sacerdócio (CG, Abril 2008), o parágrafo que inicia com “Se vocês forem como eu era”. Pergunte aos alunos: Por que devemos ficar confiantes, em vez de temerosos? Testifique das bênçãos de usufruir do Sacerdócio de Melquisedeque e de que forma ele tem abençoado sua vida, e sua família."
+     ]
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "title": "Quais são os meus deveres como portador do Sacerdócio de Melquisedeque?",
+   "intro": [
+    "O Senhor disse que todo homem que tenha sido ordenado ao sacerdócio deve “[aprender] seu dever” e “agir (...) com toda diligência” (D&C 107:99). Como portadores do Sacerdócio de Melquisedeque, podemos realizar as ordenanças do sacerdócio, servir ao próximo e convidar todos a virem a Cristo."
+   ],
+   "materials": [
+    {
+     "type": "scripture",
+     "book": "matt",
+     "chapter": 3,
+     "verses": [
+      [
+       1,
+       6
+      ]
+     ],
+     "label": "Mateus 3:1–6",
+     "desc": "Os portadores do sacerdócio pregam o evangelho"
+    },
+    {
+     "type": "scripture",
+     "book": "matt",
+     "chapter": 28,
+     "verses": [
+      [
+       19,
+       19
+      ]
+     ],
+     "label": "Mateus 28:19",
+     "desc": "Os portadores do sacerdócio pregam o evangelho"
+    },
+    {
+     "type": "scripture",
+     "book": "john",
+     "chapter": 15,
+     "verses": [
+      [
+       16,
+       16
+      ]
+     ],
+     "label": "João 15:16",
+     "desc": "Os portadores do sacerdócio pregam o evangelho"
+    },
+    {
+     "type": "scripture",
+     "book": "acts",
+     "chapter": 3,
+     "verses": [
+      [
+       1,
+       8
+      ]
+     ],
+     "label": "Atos 3:1–8",
+     "desc": "Os portadores do sacerdócio dão bênçãos para curar os enfermos e aflitos"
+    },
+    {
+     "type": "scripture",
+     "book": "james",
+     "chapter": 5,
+     "verses": [
+      [
+       14,
+       15
+      ]
+     ],
+     "label": "Tiago 5:14–15",
+     "desc": "Os portadores do sacerdócio dão bênçãos para curar os enfermos e aflitos"
+    },
+    {
+     "type": "scripture",
+     "book": "dc",
+     "chapter": 20,
+     "verses": [
+      [
+       38,
+       45
+      ]
+     ],
+     "label": "D&C 20:38–45",
+     "desc": "Os deveres dos portadores do sacerdócio"
+    },
+    {
+     "type": "scripture",
+     "book": "dc",
+     "chapter": 65,
+     "verses": [
+      [
+       2,
+       2
+      ]
+     ],
+     "label": "D&C 65:2",
+     "desc": "Os portadores do sacerdócio ajudam a governar a Igreja"
+    },
+    {
+     "type": "scripture",
+     "book": "dc",
+     "chapter": 124,
+     "verses": [
+      [
+       123,
+       123
+      ]
+     ],
+     "label": "D&C 124:123",
+     "desc": "Os portadores do sacerdócio ajudam a governar a Igreja"
+    },
+    {
+     "type": "scripture",
+     "book": "dc",
+     "chapter": 84,
+     "verses": [
+      [
+       33,
+       34
+      ]
+     ],
+     "label": "D&C 84:33–34",
+     "desc": "Os portadores do Sacerdócio de Melquisedeque devem aprender seus deveres e ser fiéis no cumprimento deles"
+    },
+    {
+     "type": "scripture",
+     "book": "dc",
+     "chapter": 107,
+     "verses": [
+      [
+       99,
+       99
+      ]
+     ],
+     "label": "D&C 107:99",
+     "desc": "Os portadores do Sacerdócio de Melquisedeque devem aprender seus deveres e ser fiéis no cumprimento deles"
+    },
+    {
+     "type": "text",
+     "label": "Élder",
+     "desc": "Guia para Estudo das Escrituras"
+    },
+    {
+     "type": "talk",
+     "title": "O Homem do Sacerdócio",
+     "speaker": "Henry B. Eyring",
+     "source": "A Liahona, maio de 2014, p. 62"
+    },
+    {
+     "type": "videos",
+     "titles": [
+      "Cumprir Seu Dever para com Deus",
+      "Fé no Sacerdócio"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "text": "Como as pessoas nessas escrituras foram abençoadas por meio do serviço prestado pelo sacerdócio?",
+     "refs": [
+      {
+       "type": "scripture",
+       "book": "matt",
+       "chapter": 3,
+       "verses": [
+        [
+         1,
+         6
+        ],
+        [
+         13,
+         17
+        ]
+       ],
+       "label": "Mateus 3:1–6, 13–17",
+       "desc": ""
+      },
+      {
+       "type": "scripture",
+       "book": "jacob",
+       "chapter": 1,
+       "verses": [
+        [
+         18,
+         19
+        ]
+       ],
+       "label": "Jacó 1:18–19",
+       "desc": ""
+      },
+      {
+       "type": "scripture",
+       "book": "alma",
+       "chapter": 15,
+       "verses": [
+        [
+         16,
+         18
+        ]
+       ],
+       "label": "Alma 15:16–18",
+       "desc": ""
+      },
+      {
+       "type": "scripture",
+       "book": "3-ne",
+       "chapter": 18,
+       "verses": [
+        [
+         1,
+         5
+        ]
+       ],
+       "label": "3 Néfi 18:1–5",
+       "desc": ""
+      }
+     ]
+    },
+    {
+     "text": "Por que as ordenanças do sacerdócio são necessárias? O que é o poder da divindade?",
+     "refs": [
+      {
+       "type": "scripture",
+       "book": "dc",
+       "chapter": 84,
+       "verses": [
+        [
+         20,
+         21
+        ]
+       ],
+       "label": "D&C 84:20–21",
+       "desc": ""
+      }
+     ]
+    }
+   ],
+   "act": [
+    "Convide cada membro do quórum a compartilhar algo que tenha aprendido durante o curso.",
+    "Preste seu próprio testemunho a respeito do Sacerdócio e de como ele tem abençoado sua vida."
+   ],
+   "guide": [
+    {
+     "num": "6.1",
+     "title": "Os deveres do portador do Sacerdócio de Melquisedeque",
+     "paragraphs": [
+      "Escreva no quadro três categorias dos deveres do sacerdócio: “Administrar as Ordenanças do Sacerdócio”, “Servir ao Próximo” e “Convidar Todos a Virem a Cristo”. Peça aos membros do quórum que escrevam no quadro o maior número de deveres do sacerdócio que puderem em cada categoria. Consulte essa lista durante a aula e acrescente mais itens a ela à medida que os alunos descobrirem outros deveres.",
+      "Explique aos alunos que ao receberem o Sacerdócio de Melquisedeque, serão ordenados ao ofício de Élder. Leia com os alunos o verbete Élder no Guia para Estudo das Escrituras. Convide os alunos a ler sobre os deveres dos élderes ordenados na Igreja hoje em dia em D&C 20:38–45; 42:44; 46:2; 107:12. Peça-lhes que identifiquem os deveres do sacerdócio e os escrevam no quadro, embaixo das respectivas categorias. Pergunte aos alunos quais os deveres que aprenderam que não sabiam que tinham. O que eles podem fazer para cumprir esses deveres?",
+      "Convide os membros do quórum a examinar as escrituras e identificar exemplos de pessoas que cumpriram seus deveres do sacerdócio (por exemplo, Mateus 3:1–6, 13–17; Jacó 1:18–19; Alma 15:16–18; 3 Néfi 18:1–5). Peça-lhes que compartilhem alguns exemplos e identifiquem a qual categoria cada exemplo pertence (“Administrar as Ordenanças do Sacerdócio”, “Servir ao Próximo” ou “Convidar Todos a Virem a Cristo”). Como as pessoas nessas escrituras foram abençoadas por meio do serviço prestado pelo sacerdócio?"
+     ]
+    },
+    {
+     "num": "6.2",
+     "title": "Administrar as Ordenanças do Sacerdócio",
+     "paragraphs": [
+      "Na categoria “Administrar as Ordenanças do Sacerdócio” escreva algumas das ordenanças realizadas pelos portadores do Sacerdócio de Melquisedeque. Ex: Dar nome e bênção a crianças; Confirmação e Dom do Espírito Santo; Bênção de Enfermos; Bênçãos Paternas e outras bênçãos de consolo e conselho; Dedicar o lar; etc. Para mais informações consulte o Manual 2: Administração da Igreja. Capítulo 20. Ordenanças e Bênçãos do Sacerdócio. Peça aos membros do quórum que escolham uma dessas ordenanças para aprenderem a realizar. Demonstre como realizar a ordenança que eles escolheram. Explique que eles serão treinados no Quórum de Élderes para realizar todas as Ordenanças do Sacerdócio. Enfatize que não devem ficar preocupados por não saberem como realizar todas as ordenanças agora. Saliente que mesmo portadores do sacerdócio experientes, muitas vezes precisam ser relembrados sobre como realizar corretamente essas ordenanças.",
+      "Se houver tempo, demonstre como outras ordenanças do Sacerdócio são realizadas.",
+      "Peça que um membro do quórum leia D&C 84:20–21. Pergunte: por que as ordenanças do sacerdócio são necessárias? O que é o poder da divindade? Explique que o poder da divindade é o poder da Expiação de Cristo. Enfatize que sem as ordenanças realizadas pela autoridade do sacerdócio as bênçãos da Expiação ficam indisponíveis."
+     ]
+    },
+    {
+     "num": "6.3",
+     "title": "Um portador do Sacerdócio deve “Servir ao Próximo” e “Convidar Todos a Virem a Cristo”",
+     "paragraphs": [
+      "A fim de enfatizar a necessidade de servir ao próximo debata as citações abaixo.",
+      "O Presidente Ezra Taft Benson ensinou: “Não é suficiente receber o sacerdócio e depois esperar sentados e passivos até que sejamos impelidos à atividade por alguém. Quando recebemos o sacerdócio, temos a obrigação de tornar-nos ativa e avidamente engajados na promoção da causa da retidão na Terra, porque o Senhor disse: ‘O que nada faz até que seja mandado e recebe um mandamento com o coração duvidoso e guarda-o com indolência, é condenado’ (D&C 58:29)” (So Shall Ye Reap, 1960, p. 21).",
+      "Presidente Harold B. Lee: “Quando um homem se torna portador do sacerdócio, torna-se um agente do Senhor. Ele deve encarar seu chamado verdadeiramente como o serviço do Senhor” (Stand Ye in Holy Places: Selected Sermons and Writings of President Harold B. Lee [Permanecei em Lugares Santos: Seleção de Sermões e Escritos do Presidente Harold B. Lee], 1976, p. 255.)"
+     ]
+    }
+   ]
+  }
+ ]
+}
